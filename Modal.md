@@ -3,7 +3,11 @@ This is main builder for modals, the entry point of this library and where to cr
 
 ## Constructor
 
-### Modal()
+### Modal(data)
+
+| Parameter | Type | Optional |
+|-|-|:-:|
+| data | string/Modal-Resolvable | ✔ |
 
 ## Properties
 

@@ -6,7 +6,13 @@ TextInput component can only be used in a [[Modal]] context.
 
 ## Constructor
 
-### TextInput()
+### TextInput(data, label, style)
+
+| Parameter | Type | Optional |
+|-|-|:-:|
+| data | TextInput-Resolvable |  |
+| label | string | ✔ |
+| style | Style-Resolvable | ✔ |
 
 ## Methods
 
